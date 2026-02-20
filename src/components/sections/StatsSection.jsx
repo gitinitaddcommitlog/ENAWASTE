@@ -1,29 +1,29 @@
 import React from 'react';
-import { FaIndustry, FaLeaf, FaClock, FaAward } from 'react-icons/fa';
+import { FaShip, FaFileAlt, FaClock, FaAward } from 'react-icons/fa';
 
 const stats = [
   {
-    icon: <FaIndustry size={32} />,
-    value: '1000+',
-    label: 'Projects Completed',
+    icon: <FaShip size={32} />,
+    value: '500+',
+    label: 'Vessels Served',
     color: 'text-blue-600'
   },
   {
-    icon: <FaLeaf size={32} />,
-    value: '99%',
+    icon: <FaFileAlt size={32} />,
+    value: '100%',
     label: 'Compliance Rate',
     color: 'text-green-600'
   },
   {
     icon: <FaClock size={32} />,
     value: '24/7',
-    label: 'Emergency Response',
+    label: 'Port Availability',
     color: 'text-orange-600'
   },
   {
     icon: <FaAward size={32} />,
     value: '15+',
-    label: 'Years Experience',
+    label: 'Years at Tema Port',
     color: 'text-yellow-600'
   }
 ];

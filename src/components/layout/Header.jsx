@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { FaBars, FaTimes, FaEnvelope } from 'react-icons/fa';
+import Logo3D from './Logo3D';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,7 +10,7 @@ const Header = () => {
   const navItems = [
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
-    { name: 'Services', path: '/services' },
+    { name: 'Services', path: '/#services' },
     { name: 'Partners', path: '/partners' },
     { name: 'Compliance', path: '/compliance' },
     { name: 'Contact', path: '/contact' },
@@ -19,12 +20,9 @@ const Header = () => {
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
       <nav className="container-custom py-4">
         <div className="flex justify-between items-center">
-          {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <div className="w-12 h-12 bg-primary-blue rounded-xl flex items-center justify-center 
-                          transform group-hover:scale-110 transition-transform duration-300">
-              <span className="text-white font-bold text-2xl">E</span>
-            </div>
+          {/* Logo with 3D effect */}
+          <Link to="/" className="flex items-center space-x-3 group">
+            <Logo3D />
             <span className="text-2xl font-bold text-primary-blue tracking-tight">
               ENAWASTE
             </span>
